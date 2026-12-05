@@ -1,0 +1,28 @@
+{
+  "name": "lab5-docker-project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lixvin1/lab5-docker-project.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/lixvin1/lab5-docker-project/issues"
+  },
+  "homepage": "https://github.com/lixvin1/lab5-docker-project#readme",
+  "dependencies": {
+    "body-parser": "^2.4.0",
+    "cors": "^2.8.6",
+    "csv-writer": "^1.6.0",
+    "express": "^5.3.0",
+    "mysql2": "^3.26.1"
+  }
+}
