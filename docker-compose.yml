@@ -19,7 +19,7 @@ services:
       DB_PASSWORD: root
       DB_NAME: user_db
     volumes:
-      - ./backend/data:/app/data
+      - ./downloads:/app/data
     depends_on:
       - db
     networks:
